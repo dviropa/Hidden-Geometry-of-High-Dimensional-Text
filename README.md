@@ -1,6 +1,5 @@
 # High-Dimensional Geometry of 20 Newsgroups
 
-Independent course project based on the *methodological outline* of the supplied Pan-Cancer dimensionality study. No measurements are copied from that study.
 
 ## Run
 
